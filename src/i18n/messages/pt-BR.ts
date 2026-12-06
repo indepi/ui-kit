@@ -1,4 +1,4 @@
-// Mensajes por defecto de quasar-kit (pt-BR). Se pueden sobreescribir desde la app.
+// Mensajes por defecto de ui-kit (pt-BR). Se pueden sobreescribir desde la app.
 export default {
   "street": "Caoule",
   "streetNumber": "Aoutura",

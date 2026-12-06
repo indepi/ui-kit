@@ -5,7 +5,7 @@ import messages from './messages';
 
 /**
  * i18n propio del kit. Se usa mientras la app no registre el suyo con
- * `installQuasarKit(app, { i18n })`.
+ * `installUiKit(app, { i18n })`.
  */
 const ownI18n = createI18n({
   locale: 'es-AR',

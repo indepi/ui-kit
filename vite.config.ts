@@ -23,7 +23,7 @@ export default defineConfig({
     lib: {
       entry: 'src/index.ts',
       formats: ['es', 'cjs'],
-      fileName: (format) => (format === 'es' ? 'quasar-kit.js' : 'quasar-kit.cjs'),
+      fileName: (format) => (format === 'es' ? 'ui-kit.js' : 'ui-kit.cjs'),
     },
     sourcemap: true,
     rollupOptions: {

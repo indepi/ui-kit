@@ -64,6 +64,6 @@ export { RoutesPlugin } from './core/plugins/routes-plugin';
 export { useUIStore } from './stores/ui';
 
 // Integración
-export { installQuasarKit } from './install';
-export type { QuasarKitOptions } from './install';
+export { installUiKit } from './install';
+export type { UiKitOptions } from './install';
 export { i18n, messages, setHostI18n } from './i18n';

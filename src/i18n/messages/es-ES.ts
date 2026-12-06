@@ -1,4 +1,4 @@
-// Mensajes por defecto de quasar-kit (es-ES). Se pueden sobreescribir desde la app.
+// Mensajes por defecto de ui-kit (es-ES). Se pueden sobreescribir desde la app.
 export default {
   "street": "Calle",
   "streetNumber": "Altura",

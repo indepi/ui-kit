@@ -1,4 +1,4 @@
-# @indepi/quasar-kit
+# @indepi/ui-kit
 
 Librería de componentes Vue 3 + Quasar y comportamiento frontend reutilizable, extraída de SiRES
 sin nada del dominio de negocio (reservas, tenants, etc.).
@@ -27,14 +27,14 @@ Se mezclan con los de la app sin pisarlos.
 Requiere en la app: `vue`, `quasar`, `vue-i18n` (modo composition), `vue-router`, `pinia`.
 
 ```ts
-// boot/quasar-kit.ts (Quasar)
+// boot/ui-kit.ts (Quasar)
 import { boot } from 'quasar/wrappers';
-import { installQuasarKit, core } from '@indepi/quasar-kit';
-import '@indepi/quasar-kit/style.css';
+import { installUiKit, core } from '@indepi/ui-kit';
+import '@indepi/ui-kit/style.css';
 import { i18n } from './i18n';
 
 export default boot(({ app, router }) => {
-  installQuasarKit(app, {
+  installUiKit(app, {
     i18n,                         // opcional: sin esto el kit instala el suyo
     router,
     config: 'cfg/config.json',    // URL u objeto (BACKEND_URL, AUTH_MODE, THEME, FIREBASE, ...)
@@ -49,7 +49,7 @@ export default boot(({ app, router }) => {
 
 ```vue
 <script setup lang="ts">
-import { DataTable, InputEmail } from '@indepi/quasar-kit';
+import { DataTable, InputEmail } from '@indepi/ui-kit';
 </script>
 ```
 

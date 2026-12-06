@@ -5,7 +5,7 @@ import type { Router } from 'vue-router';
 import type { Core } from './core/core';
 import { ownI18n, setHostI18n } from './i18n';
 
-export interface QuasarKitOptions {
+export interface UiKitOptions {
   /** i18n (vue-i18n, modo composition) de la app. Si falta, el kit instala el suyo. */
   i18n?: unknown;
   /** Router de la app (lo usa el API para redirigir ante 401/403). */
@@ -30,7 +30,7 @@ export interface QuasarKitOptions {
  * Conecta el kit con la app. Llamar desde un boot file de Quasar (o antes de `app.mount`).
  * No arranca nada: luego se invoca `core.init()` cuando la app esté lista.
  */
-export function installQuasarKit(app: App, options: QuasarKitOptions = {}) {
+export function installUiKit(app: App, options: UiKitOptions = {}) {
   if (options.i18n) {
     setHostI18n(options.i18n);
   } else {

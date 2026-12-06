@@ -1,20 +1,20 @@
 {
-  "name": "@indepi/quasar-kit",
+  "name": "@indepi/ui-kit",
   "version": "0.1.0",
   "description": "Componentes Vue 3 + Quasar y comportamiento frontend reutilizable (core, auth, API, UI, i18n)",
   "type": "module",
   "license": "UNLICENSED",
   "files": ["dist", "README.md"],
-  "main": "./dist/quasar-kit.cjs",
-  "module": "./dist/quasar-kit.js",
+  "main": "./dist/ui-kit.cjs",
+  "module": "./dist/ui-kit.js",
   "types": "./dist/index.d.ts",
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
-      "import": "./dist/quasar-kit.js",
-      "require": "./dist/quasar-kit.cjs"
+      "import": "./dist/ui-kit.js",
+      "require": "./dist/ui-kit.cjs"
     },
-    "./style.css": "./dist/quasar-kit.css"
+    "./style.css": "./dist/ui-kit.css"
   },
   "sideEffects": ["*.css"],
   "scripts": {
