@@ -10,6 +10,7 @@
 </template>
 
 <script setup>
+import { computed } from 'vue';
 import { format, parse } from 'date-fns';
 import { core } from '../core/core';
 
