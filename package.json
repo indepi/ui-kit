@@ -1,0 +1,68 @@
+{
+  "name": "@indepi/quasar-kit",
+  "version": "0.1.0",
+  "description": "Componentes Vue 3 + Quasar y comportamiento frontend reutilizable (core, auth, API, UI, i18n)",
+  "type": "module",
+  "license": "UNLICENSED",
+  "files": ["dist", "README.md"],
+  "main": "./dist/quasar-kit.cjs",
+  "module": "./dist/quasar-kit.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/quasar-kit.js",
+      "require": "./dist/quasar-kit.cjs"
+    },
+    "./style.css": "./dist/quasar-kit.css"
+  },
+  "sideEffects": ["*.css"],
+  "scripts": {
+    "build": "vite build",
+    "typecheck": "vue-tsc --noEmit",
+    "dev": "vite build --watch"
+  },
+  "dependencies": {
+    "@capacitor-firebase/authentication": "^8.2.0",
+    "@capacitor/browser": "^8.0.3",
+    "@capacitor/core": "^8.3.4",
+    "@capacitor/geolocation": "^8.2.0",
+    "@capacitor/status-bar": "^8.0.2",
+    "@capawesome/capacitor-android-edge-to-edge-support": "^8.0.8",
+    "@googlemaps/js-api-loader": "^2.1.1",
+    "@types/google.maps": "^3.65.2",
+    "axios": "^1.7.2",
+    "crypto-js": "^4.2.0",
+    "date-fns": "^2.30.0",
+    "firebase": "^12.14.0",
+    "jspdf": "^3.0.1",
+    "jspdf-autotable": "^5.0.2",
+    "ol": "^10.2.1",
+    "vue-signature-pad": "^3.0.2"
+  },
+  "peerDependencies": {
+    "@quasar/extras": "^1.16.17",
+    "pinia": "^2.1.7",
+    "quasar": "^2.16.4",
+    "vue": "^3.3.4",
+    "vue-i18n": "^9.13.1",
+    "vue-router": "^4.3.2"
+  },
+  "devDependencies": {
+    "@quasar/extras": "^1.16.17",
+    "@quasar/vite-plugin": "^1.7.0",
+    "@types/crypto-js": "^4.2.2",
+    "@types/node": "^20.5.9",
+    "@vitejs/plugin-vue": "^5.2.0",
+    "pinia": "^2.1.7",
+    "quasar": "^2.16.4",
+    "sass": "^1.77.0",
+    "typescript": "~5.5.3",
+    "vite": "^6.0.0",
+    "vite-plugin-dts": "^4.3.0",
+    "vue": "^3.3.4",
+    "vue-i18n": "^9.13.1",
+    "vue-router": "^4.3.2",
+    "vue-tsc": "^2.0.29"
+  }
+}
