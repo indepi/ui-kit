@@ -19,6 +19,7 @@
   "sideEffects": ["*.css"],
   "scripts": {
     "build": "vite build",
+    "prepare": "vite build",
     "typecheck": "vue-tsc --noEmit",
     "dev": "vite build --watch"
   },
