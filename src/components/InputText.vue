@@ -2,7 +2,7 @@
   <q-input
     ref="internalRef"
     :autofocus="autofocus"
-    :class="'q-mb-sm' + inputClass"
+    :class="['q-mb-sm', inputClass]"
     :filled="!outlined"
     v-model="model"
     :label="label"

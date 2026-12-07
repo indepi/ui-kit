@@ -81,10 +81,14 @@ export class Config {
   }
 
   async reload() {
-    console.debug('loading config from cfg/config.json...');
-    const rawConfig = await fetch('cfg/config.json');
+    let config: Record<string, any>;
+    if (typeof this.source === 'string') {
+      console.debug(`loading config from ${this.source}...`);
+      config = await (await fetch(this.source)).json();
+    } else {
+      config = this.source;
+    }
 
-    const config = await rawConfig.json();
     this.backendURL = config.BACKEND_URL;
     this.authMode = config.AUTH_MODE ?? 'classic';
 
