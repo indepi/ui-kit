@@ -86,10 +86,9 @@ export class Core {
 
       this.ui.updateSplashScreenStatus($t('startingApp'));
 
-      await this.ui.init();
-
       this.ui.updateSplashScreenStatus($t('initializingConfig'));
       await this.config.init();
+      await this.ui.init();
       if (this.versionUrl) {
         this.versionInfo = await fetch(this.versionUrl)
           .then((r) => r.json())
